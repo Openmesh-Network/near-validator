@@ -5,13 +5,13 @@
 }:
 rustPlatform.buildRustPackage rec {
   pname = "nearcore";
-  version = "2.15.0";
+  version = "2.15.1";
 
   src = pkgs.fetchFromGitHub {
     owner = "near";
     repo = "nearcore";
     tag = version;
-    hash = "sha256-hvNTpUCCkIrXkNH5tTv5jf77v7F5hN7li++3X9STixg=";
+    hash = "sha256-rLAN3mBkd8ljO2kL/4gWF7M+Wugy4JY24FU4AYt9JQQ=";
   };
 
   cargoLock = {
